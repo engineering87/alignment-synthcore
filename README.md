@@ -165,7 +165,7 @@ Rebuild and commit `site/data.json` after new results; the site never changes a 
 
 ## License
 
-MIT. Baseline and method code may reuse SynthCore's MIT-licensed experiment code with attribution.
+MIT, see [LICENSE](LICENSE). Baseline and method code may reuse SynthCore's MIT-licensed experiment code with attribution.
 
 ## Additional Claude research imports
 
